@@ -1,15 +1,10 @@
 import Playgrounds
 
-import Playgrounds
-
 #Playground {
-    let cardName: String = "Visa"
-    let cashbackPercent: Double = 1.5
-    var transactionCount: Int = 12
-    var isActive: Bool = true
+    var balance: Int = 1250
 
-    print(cardName)
-    print(cashbackPercent)
-    print(transactionCount)
-    print(isActive)
+    print("Deposit: \(balance + 300)")
+    print("Payment: \(balance - 45)")
+    print("Double: \(balance * 2)")
+    print("Split into 4: \(balance / 4)")
 }
